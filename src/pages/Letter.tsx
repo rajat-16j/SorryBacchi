@@ -42,6 +42,8 @@ export default function Letter() {
           <p className="animate-fade-in-up" style={{ animationDelay: '0.45s' }}>
             Hum kal boht soche khud p boht gussa aaya
             Hum aaj ke baad kabhi tumko tang nahi krenge
+            Soche the next year saath me acche se start krenge
+            Lekin bhagwan bhi nahi chahte ki hum mile dekho hum aarhe to tum jaa rhi
             Hum nahi chahte tum mere karan dukhi raho tum khush rho
             hum tumko khush dekhna chahte hai bas sirf haste rho pagal jaisa nahi
             hum soche hai hum rhenge tmhre sath to ab tumko bharosa nahi hoga
@@ -49,6 +51,7 @@ export default function Letter() {
             Hum jaa rhe, humko jane do hum tmhre layak nahi
             Hum nhi rulana chahte tumko kabhi
             Hum nahi rhenge to tum kam pareshan hogi 
+            By the way Happy New Year, Bacchi sorry jaa rhe lekin usi me tm khush rhogi
           </p>
           <p className="animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
             Tum sirf apna dhyaan rakho, khush rho, aur humesha haste rho
