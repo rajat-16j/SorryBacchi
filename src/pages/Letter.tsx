@@ -30,8 +30,8 @@ export default function Letter() {
       
           </p>
           <p className="animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
-            Bacchi hum boht pyar krte hai tumse 
-            lekin tum nahi krti hum iska pura respect karte hai
+            Bacchi hum jante h jo hum feel krte tum nahi krti
+            hum iska pura respect karte hai
             Hum kal jabardasti nahi krrhe the tumhare sath
             bas behes m hum ek h cheez repeatedly puchne lage
             Hum boht gande hai hum jabardasti nahi krrhe the lekin
