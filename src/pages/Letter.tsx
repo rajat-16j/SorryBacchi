@@ -18,7 +18,6 @@ export default function Letter() {
         <article className="mt-8 space-y-6 font-serif text-lg leading-relaxed text-rose-950/90">
           <p className="animate-fade-in-up">
             My dearest Bacchi, Kal jo hua hum safai nahi derhe
-            Hum tumhare layak nahi hai bilkul bhi
             Hum tumhara aansu rokne wala banna chahte
             Lekin mere wajah se tum royi kal
             
@@ -27,7 +26,6 @@ export default function Letter() {
             Hum Boht kharab ladka hai boht hi kharab
             Humko baar baar nahi puchna chahiye tha ki tum kya feel kar rahi ho
             hum boht irritating hai na? 
-            Hum jaante hai hum tumhare layak nahi hai
             Hum abse kabhi tumko pareshan nahi krenge kabhi nahi
       
           </p>
@@ -38,27 +36,6 @@ export default function Letter() {
             bas behes m hum ek h cheez repeatedly puchne lage
             Hum boht gande hai hum jabardasti nahi krrhe the lekin
             humko maaf kardo , hum nahi chahe kabi tum roo mere karan
-          </p>
-          <p className="animate-fade-in-up" style={{ animationDelay: '0.45s' }}>
-            Hum kal boht soche khud p boht gussa aaya
-            Hum aaj ke baad kabhi tumko tang nahi krenge
-            Soche the next year saath me acche se start krenge
-            Lekin bhagwan bhi nahi chahte ki hum mile dekho hum aarhe to tum jaa rhi
-            Hum nahi chahte tum mere karan dukhi raho tum khush rho
-            hum tumko khush dekhna chahte hai bas sirf haste rho pagal jaisa nahi
-            hum soche hai hum rhenge tmhre sath to ab tumko bharosa nahi hoga
-            hum nahi chahte ab tum mere karan dukhi ho ya roo
-            Hum jaa rhe, humko jane do hum tmhre layak nahi
-            Hum nhi rulana chahte tumko kabhi
-            Hum nahi rhenge to tum kam pareshan hogi 
-            By the way Happy New Year, Bacchi sorry jaa rhe lekin usi me tm khush rhogi
-          </p>
-          <p className="animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
-            Tum sirf apna dhyaan rakho, khush rho, aur humesha haste rho
-            Tum boht samajhdar hai bht strong h, 
-            Huko tumpr proud hai,
-            jaldi tumhara bhai theek hoga jldi tmhre papa k bhi business shi hoga
-            Jldi tmhra family stable hojayega 
           </p>
           <p className="font-script text-4xl text-rose-700 text-right pt-2 animate-fade-in">
             — Yours, always, Bacchi

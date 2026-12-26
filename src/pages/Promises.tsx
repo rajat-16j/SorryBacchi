@@ -8,22 +8,17 @@ const promises = [
   {
     icon: Ear,
     title: 'kabhi nahi',
-    text: 'Tum udas mat hona hum wada krte hai hum tang nahi krunga bacchi',
-  },
-  {
-    icon: Sunrise,
-    title: 'Hamesha',
-    text: 'Tumko kabhi bhi lage tum problem me ho humko bolna jo manti ho wohi samjh ke bolna hum fat se aajayenge',
+    text: 'Tum udas mat hona ',
   },
   {
     icon: Heart,
-    title: 'Zarur',
-    text: 'ye mat sochna hum chod ke ja rhe hum hmesha utna hi pyr krenge tumse har din lekin hm rhenge to tum pareshan hote rhegi',
+    title: 'Ek promise',
+    text: 'Hum kabhi bhi tumhare sath aisa nahi krenge ki tum udas ho jao',
   },
   {
-    icon: Handshake,
-    title: 'Ek request',
-    text: 'Hum jo paisa diye hai tumko, wo tmhre birthday ke liye jama kr rhe the, tmko mera kasm kabhi kuch mani hogi to return mat krna, apne birthday me khrch krna humko khushi hoga, tension mat lo hum itne bhi kharab nahi h tumko bad badnam krenge aisa soche bhi to usi time hum totla ho jaye nipat jaye turant isiliye pls usko return mat krna, humko khushi hoga tumhare birthday me tumhara smile dekhke',
+    icon: Sunrise,
+    title: 'Ek aur promise',
+    text: 'Hum waisa kabhi baat nahi krenge abse pakka',
   },
 ];
 
