@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fdf6f4;
+  color: #4a2e3a;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #e8a0a8;
+  color: #fff;
+}
+
+.heart-bg {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(232, 160, 168, 0.25), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(214, 130, 150, 0.2), transparent 45%),
+    radial-gradient(circle at 60% 10%, rgba(250, 220, 210, 0.6), transparent 40%),
+    #fdf6f4;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
